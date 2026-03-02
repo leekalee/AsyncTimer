@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Асинхронный таймер</title>
+    <style>
+        body {font-family: Arial, sans-serif;background: #f5f5f5;}
+        .card {width: 300px;margin: 100px auto;padding: 20px;background: white;border-radius: 10px;text-align: center;box-shadow: 0 4px 10px rgba(0,0,0,0.1);}
+        input {width: 100%;padding: 8px;font-size: 16px;margin-bottom: 15px;}
+        #timerDisplay {font-size: 40px;margin: 15px 0;}
+        button {padding: 8px 15px;font-size: 16px;cursor: pointer;margin: 5px;}
+        .secondary {background: #ddd;}
+    </style>
+</head>
+<body>
+
+<hr>
+<div class="card">
+    <h2>Домашнее задание: Таймер</h2>
+
+    <input type="number" id="timerInput" placeholder="Секунды">
+
+    <div id="timerDisplay">0</div>
+
+    <div class="controls">
+        <button id="startTimerBtn">Старт</button>
+        <button id="resetTimerBtn" class="secondary">Сброс</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
